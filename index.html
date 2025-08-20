@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Redesign</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">
+                <i class="fab fa-spotify"></i>
+                Spotify
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#">Premium</a>
+                <a href="#">Support</a>
+                <a href="#">Download</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="btn btn-login">Log in</button>
+                <button class="btn btn-signup">Sign up</button>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <section class="hero reveal"> 
+        <div class="container hero-content">
+            <h1>Music for everyone</h1>
+            <p>Millions of songs. No credit card needed. Listen to the songs you love and enjoy music from all over the world.</p>
+            <button class="btn-hero" id="getStartedBtn">GET STARTED</button>
+        </div>
+        </section>
+    </section>
+
+    <!-- Trending songs Section (Slider) -->
+    <section class="slider-section container">
+        <section class="slider-section container slide-left"></section>
+        <div class="section-header">
+            <h2 class="section-title">Trending songs</h2>
+            <div class="slider-controls">
+                <button class="slider-btn prev-recently">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-recently">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+        <div class="slider-container">
+            <div class="slider-track" id="recently-played-slider">
+                <!-- Trending song Item 1 -->
+                <div class="slider-item">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="RapCaviar" class="slider-img">
+                    <h3 class="slider-title">RapCaviar</h3>
+                    <p class="slider-desc">Playlist • 75 songs</p>
+                </div>
+                
+                <!-- Trending song Item 2 -->
+                <div class="slider-item">
+                    <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Today's Top Hits" class="slider-img">
+                    <h3 class="slider-title">Today's Top Hits</h3>
+                    <p class="slider-desc">Playlist • 50 songs</p>
+                </div>
+                
+                <!-- Trending song Item 3 -->
+                <div class="slider-item">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="All Out 80s" class="slider-img">
+                    <h3 class="slider-title">All Out 80s</h3>
+                    <p class="slider-desc">Playlist • 45 songs</p>
+                </div>
+                
+                <!-- Trending song Item 4 -->
+                <div class="slider-item">
+                    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Rock Classics" class="slider-img">
+                    <h3 class="slider-title">Rock Classics</h3>
+                    <p class="slider-desc">Playlist • 60 songs</p>
+                </div>
+                
+                <!-- Trending song Item 5 -->
+                <div class="slider-item">
+                    <img src="chillHits.jpg" alt="Chill Hits" class="slider-img">
+                    <h3 class="slider-title">Chill Hits</h3>
+                    <p class="slider-desc">Playlist • 40 songs</p>
+                </div>
+                
+                <!-- Trending song Item 6 -->
+                <div class="slider-item">
+                    <img src="moodBooster.jpg" alt="Mood Booster" class="slider-img">
+                    <h3 class="slider-title">Mood Booster</h3>
+                    <p class="slider-desc">Playlist • 55 songs</p>
+                </div>
+                
+                <!-- Trending song Item 7 -->
+                <div class="slider-item">
+                    <img src="viralHits.jpg" alt="Viral Hits" class="slider-img">
+                    <h3 class="slider-title">Viral Hits</h3>
+                    <p class="slider-desc">Playlist • 35 songs</p>
+                </div>
+                
+                <!-- Trending song Item 8 -->
+                <div class="slider-item">
+                    <img src="peacefulPiano.jpg" alt="Peaceful Piano" class="slider-img">
+                    <h3 class="slider-title">Peaceful Piano</h3>
+                    <p class="slider-desc">Playlist • 42 songs</p>
+                </div>
+                <!-- Trending song Item 9 -->
+                <div class="slider-item">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="RapCaviar" class="slider-img">
+                    <h3 class="slider-title">RapCaviar</h3>
+                    <p class="slider-desc">Playlist • 75 songs</p>
+                </div>
+                </div>
+            </div>
+        </div>
+        </section>
+    </section>
+
+    <!-- Featured Content -->
+    <section class="featured container">
+        <section class="featured container zoom">
+        <h2 class="section-title">Featured Playlists</h2>
+        <div class="cards-grid">
+            <!-- Card 1 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Today's Top Hits" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Today's Top Hits</h3>
+                    <p class="card-desc">The most popular songs right now</p>
+                </div>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="RapCaviar" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">RapCaviar</h3>
+                    <p class="card-desc">New music from Drake, Kendrick and more</p>
+                </div>
+            </div>
+            
+            <!-- Card 3 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="All Out 80s" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">All Out 80s</h3>
+                    <p class="card-desc">The biggest hits of the 1980s</p>
+                </div>
+            </div>
+            
+            <!-- Card 4 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Rock Classics" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Rock Classics</h3>
+                    <p class="card-desc">Rock legends & epic songs</p>
+                </div>
+            </div>
+            
+            <!-- Card 5 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Chill Hits" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Chill Hits</h3>
+                    <p class="card-desc">Kick back to the best new and recent chill hits</p>
+                </div>
+            </div>
+            
+            <!-- Card 6 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="moodBooster.jpg" alt="Mood Booster" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Mood Booster</h3>
+                    <p class="card-desc">Get happy with today's dose of feel-good songs</p>
+                </div>
+            </div>
+        </div>
+        </section>
+    </section>
+
+    <!-- Made For You Section -->
+    <section class="made-for-you container">
+        <section class="made-for-you container slide-right">
+        <h2 class="section-title">Made For You</h2>
+        <div class="cards-grid">
+            <!-- Card 1 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Discover Weekly" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Discover Weekly</h3>
+                    <p class="card-desc">Your weekly mixtape of fresh music</p>
+                </div>
+            </div>
+            
+            <!-- Card 2 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Release Radar" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Release Radar</h3>
+                    <p class="card-desc">Catch all the latest music from artists you follow</p>
+                </div>
+            </div>
+            
+            <!-- Card 3 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Daily Mix 1" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Daily Mix 1</h3>
+                    <p class="card-desc">Made for you based on your listening habits</p>
+                </div>
+            </div>
+            
+            <!-- Card 4 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Daily Mix 2" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Daily Mix 2</h3>
+                    <p class="card-desc">Made for you based on your listening habits</p>
+                </div>
+            </div>
+             <!-- Card 5 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="https://images.unsplash.com/photo-1571330735066-03aaa9429d89?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Discover Weekly" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Discover Weekly</h3>
+                    <p class="card-desc">Your weekly mixtape of fresh music</p>
+                </div>
+            </div>
+        </div>
+        </section>
+    </section>
+
+    <!-- Popular Artists Section (Slider) -->
+    <section class="slider-section container">
+        <section class="slider-section container slide-left">
+        <div class="section-header">
+            <h2 class="section-title">Popular Artists</h2>
+            <div class="slider-controls">
+                <button class="slider-btn prev-artists">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="slider-btn next-artists">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+        <div class="slider-container">
+            <div class="slider-track" id="artists-slider">
+                <!-- Artist 1 -->
+                <div class="slider-item artist-card">
+                    <img src="taylorSwift.jpg" alt="Taylor Swift" class="artist-img">
+                    <h3 class="slider-title">Taylor Swift</h3>
+                    <p class="slider-desc">Artist</p>
+                </div>
+                
+                <!-- Artist 2 -->
+                <div class="slider-item artist-card">
+                    <img src="drake.jpg" alt="Drake" class="artist-img">
+                    <h3 class="slider-title">Drake</h3>
+                    <p class="slider-desc">Artist</p>
+                </div>
+                
+                <!-- Artist 3 -->
+                <div class="slider-item artist-card">
+                    <img src="BillieEilish.jpg" alt="Billie Eilish" class="artist-img">
+                    <h3 class="slider-title">Billie Eilish</h3>
+                    <p class="slider-desc">Artist</p>
+                </div>
+                
+                <!-- Artist 4 -->
+                <div class="slider-item artist-card">
+                    <img src="TheWeeknd.jpg" alt="The Weeknd" class="artist-img">
+                    <h3 class="slider-title">The Weeknd</h3>
+                    <p class="slider-desc">Artist</p>
+                </div>
+                
+                <!-- Artist 5 -->
+                <div class="slider-item artist-card">
+                    <img src="ArianaGrande.jpg" alt="Ariana Grande" class="artist-img">
+                    <h3 class="slider-title">Ariana Grande</h3>
+                    <p class="slider-desc">Artist</p>
+                </div>
+                
+                <!-- Artist 6 -->
+                <div class="slider-item artist-card">
+                    <img src="EdSheeran.jpg" alt="Ed Sheeran" class="artist-img">
+                    <h3 class="slider-title">Ed Sheeran</h3>
+                    <p class="slider-desc">Artist</p>
+                </div>
+                
+                <!-- Artist 7 -->
+                <div class="slider-item artist-card">
+                    <img src="DuaLipa.jpg" alt="Dua Lipa" class="artist-img">
+                    <h3 class="slider-title">Dua Lipa</h3>
+                    <p class="slider-desc">Artist</p>
+                </div>
+                
+                <!-- Artist 8 -->
+                <div class="slider-item artist-card">
+                    <img src="BrunoMars.jpg" alt="Bruno Mars" class="artist-img">
+                    <h3 class="slider-title">Bruno Mars</h3>
+                    <p class="slider-desc">Artist</p>
+                </div>
+            </div>
+        </div>
+        </section>
+    </section>
+
+    <!-- Podcasts Section -->
+    <section class="podcasts container">
+        <section class="podcasts container zoom">
+        <h2 class="section-title">Popular Podcasts</h2>
+        <div class="cards-grid">
+            <!-- Podcast 1 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="podcast1.jpg" alt="Podcast 1" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">The Joe Rogan Experience</h3>
+                    <p class="card-desc">Podcast • Joe Rogan</p>
+                </div>
+            </div>
+            
+            <!-- Podcast 2 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="podcast2.jpg" alt="Podcast 2" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">TED Talks Daily</h3>
+                    <p class="card-desc">Podcast • TED</p>
+                </div>
+            </div>
+            
+            <!-- Podcast 3 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="podcast3.jpg" alt="Podcast 3" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">The Daily</h3>
+                    <p class="card-desc">Podcast • The New York Times</p>
+                </div>
+            </div>
+            
+            <!-- Podcast 4 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="podcast4.jpg" alt="Podcast 4" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Crime Junkie</h3>
+                    <p class="card-desc">Podcast • Audiochuck</p>
+                </div>
+            </div>
+
+            <!-- Podcast 5 -->
+            <div class="card">
+                <div style="position: relative;">
+                    <img src="podcast5.jpg" alt="Podcast 1" class="card-img">
+                    <div class="play-icon">
+                        <i class="fas fa-play"></i>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">The Joe Rogan Experience</h3>
+                    <p class="card-desc">Podcast • Joe Rogan</p>
+                </div>
+            </div>
+        </div>
+        </section>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Jobs</a></li>
+                        <li><a href="#">For the Record</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Communities</h3>
+                    <ul>
+                        <li><a href="#">For Artists</a></li>
+                        <li><a href="#">Developers</a></li>
+                        <li><a href="#">Advertising</a></li>
+                        <li><a href="#">Investors</a></li>
+                        <li><a href="#">Vendors</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Web Player</a></li>
+                        <li><a href="#">Free Mobile App</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Spotify AB</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">
+                <i class="fas fa-times"></i>
+            </button>
+            <h2 class="modal-title">Sign Up for Spotify</h2>
+            <form>
+                <div style="margin-bottom: 20px;">
+                    <label for="email" style="display: block; margin-bottom: 8px;">Email address</label>
+                    <input type="email" id="email" style="width: 100%; padding: 12px; border-radius: 5px; border: 1px solid var(--gray-text); background-color: var(--dark-bg); color: var(--light-text);">
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <label for="password" style="display: block; margin-bottom: 8px;">Password</label>
+                    <input type="password" id="password" style="width: 100%; padding: 12px; border-radius: 5px; border: 1px solid var(--gray-text); background-color: var(--dark-bg); color: var(--light-text);">
+                </div>
+                <button type="submit" class="btn-hero" style="width: 100%; text-align: center;">Sign Up</button>
+            </form>
+        </div>
+    </div>
+   <script src="script.js"></script>
+</body>
+</html>
